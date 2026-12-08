@@ -1,51 +1,141 @@
-<!-- Animated SVG Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=180&section=header&text=Manav%20Tejani&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=NIT%20Warangal%20%7C%20AI%2FML%20%7C%20Web%20Dev%20%7C%20Competitive%20Programming&descAlignY=60&descSize=16" alt="Manav Tejani Banner" />
-</p>
-
-<!-- Animated Typing Intro -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/manav-tejani-559731373/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=680&lines=Freshman+in+AI%2FML+at+NIT+Warangal;Building+ML+models+%26+exploring+Web+Dev;Practicing+Competitive+Programming+%26+DSA" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Manav%20Tejani&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20%26%20Data%20Science%20%40%20NIT%20Warangal&descAlignY=62&descSize=18" alt="Manav Tejani" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Manav20032008">
-    <img src="https://img.shields.io/badge/GitHub-Manav20032008-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/manav-tejani-559731373/">
-    <img src="https://img.shields.io/badge/LinkedIn-Manav%20Tejani-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+ML+models+that+ship+as+full-stack+apps;Teaching+compilers+to+spot+vulnerable+C%2FC%2B%2B;Solving+problems+on+LeetCode+%26+Codeforces;Executive+Member+%7C+Software+Development+Club" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manav-tejani-559731373/"><img src="https://img.shields.io/badge/LinkedIn-Manav%20Tejani-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://leetcode.com/u/Manav20032008/"><img src="https://img.shields.io/badge/LeetCode-Manav20032008-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://codeforces.com/profile/manavc2006"><img src="https://img.shields.io/badge/Codeforces-manavc2006-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 </p>
 
 ---
 
-### About Me
+## About me
 
-- **Education:** Freshman in AI/ML at **NIT Warangal**
-- **Focus Areas:** Artificial Intelligence & Machine Learning, Data Structures & Algorithms, Competitive Programming, and Full-Stack / Web Development
-- **Open Source & Learning:** Exploring ML workflows, data pipelines, and collaborative coding
-
----
-
-### Tech Stack & Learning Roadmap
-
-| Domain | Core Tools & Topics | Status |
-| :--- | :--- | :--- |
-| **AI / Machine Learning** | Python, NumPy, Pandas, Scikit-Learn, Model Training & Evaluation | Active |
-| **Competitive Programming** | C++ / Python, Arrays, Recursion, Graphs, DP, Time Complexity | Practicing |
-| **Web Development** | HTML5, CSS3, JavaScript, Git & GitHub Workflows | Learning & Building |
+- 🎓 **AI & Data Science '29** at **NIT Warangal**, based in Surat, Gujarat
+- 🧑‍💻 **Executive Member**, Software Development Club
+- 🔬 Into **machine learning, secure compilers, and full-stack apps**, and I like taking a model all the way to a working product
+- 🧩 Practicing **DSA** daily: Python on LeetCode, C++ on Codeforces
 
 ---
 
-### GitHub Analytics
+## Tech stack
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css" />
+
+**Web & backend**<br>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,fastapi,postgres,docker" />
+
+**ML & data**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas" /><br>
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
+![NLTK](https://img.shields.io/badge/NLTK-154f5b?style=flat-square)
+![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=flat-square&logoColor=black)
+![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+---
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ VulnHGNN
+Secure compiler design project that **finds vulnerabilities in C and C++ code using AI models**.<br>
+`Python` `AI models` `Compiler design`<br>
+[View repo](https://github.com/Manav20032008/VulnHGNN)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 OncoAI
+Full-stack platform that classifies cell-nuclei features as **benign or malignant**. Trains 7 candidate models with GridSearchCV and auto-selects the best by F1.<br>
+`FastAPI` `React + TS` `PostgreSQL` `XGBoost` `Docker`<br>
+[View repo](https://github.com/Manav20032008/OncoAI-cancer_cell_detection)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 Inventory Demand Forecasting
+ML forecasting with lag, rolling and date features, served through an API and dashboard to cut stockouts and overstock.<br>
+`XGBoost` `LightGBM` `FastAPI` `React` `Docker`<br>
+[View repo](https://github.com/Manav20032008/INVENTORY-DEMAND-FORECASTING)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧮 C-DSA
+My DSA journey tracker: an Excel sheet of questions sorted by topic, with **Python solutions for LeetCode** and **C++ solutions for Codeforces**.<br>
+`Python` `C++` `DSA`<br>
+[View repo](https://github.com/Manav20032008/C-DSA)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ♟️ Chess
+A two-player chess game built in Python with **pygame**.<br>
+`Python` `pygame`<br>
+[View repo](https://github.com/Manav20032008/Chess)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ CPP
+Where I started with C++: basic syntax practice files.<br>
+`C++`<br>
+[View repo](https://github.com/Manav20032008/CPP)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Problem solving
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manav20032008&show_icons=true&theme=tokyonight&hide_border=true" alt="Manav's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manav20032008&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://leetcard.jacoblin.cool/Manav20032008?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+</p>
+
+---
+
+## GitHub analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Manav20032008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manav20032008&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manav20032008&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manav20032008&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manav20032008&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manav20032008/Manav20032008/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Manav20032008/Manav20032008/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=100&section=footer" />
 </p>

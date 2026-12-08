@@ -1,98 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manav Tejani — Interactive Banner</title>
-  <style>
-    body {
-      margin: 0;
-      background: #090d16;
-      color: #f8fafc;
-      font-family: system-ui, -apple-system, sans-serif;
-      display: grid;
-      place-items: center;
-      min-height: 100vh;
-      overflow: hidden;
-    }
-    canvas { position: fixed; inset: 0; z-index: 0; }
-    .card {
-      position: relative; z-index: 1; padding: 2rem 2.5rem;
-      border-radius: 16px; background: rgba(15, 23, 42, 0.78);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      backdrop-filter: blur(10px); text-align: center; max-width: 520px;
-    }
-    .role { color: #38bdf8; font-weight: 600; min-height: 1.5em; margin-top: 0.5rem; }
-    .links { margin-top: 1.25rem; display: flex; gap: 1rem; justify-content: center; }
-    .links a {
-      color: #e2e8f0; text-decoration: none; padding: 0.5rem 1rem;
-      border-radius: 8px; border: 1px solid rgba(148, 163, 184, 0.3);
-    }
-    .links a:hover { border-color: #38bdf8; color: #38bdf8; }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Manav Tejani | ML, compilers and full-stack</title>
+<meta name="description" content="Manav Tejani, AI & Data Science at NIT Warangal. Machine learning, secure compiler design, full-stack apps and competitive programming." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#070b14;--surface:#0e1626;--line:#1d2a44;--text:#e6edf7;--muted:#8da0bf;--accent:#38bdf8;--accent2:#1d4ed8}
+:root[data-theme="light"]{--bg:#f5f8fc;--surface:#fff;--line:#d5dfee;--text:#0b1220;--muted:#51627f;--accent:#0369a1;--accent2:#1d4ed8}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f8fc;--surface:#fff;--line:#d5dfee;--text:#0b1220;--muted:#51627f;--accent:#0369a1;--accent2:#1d4ed8}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:.8rem clamp(1rem,4vw,3rem);backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--line)}
+nav .links{display:flex;gap:1.2rem;align-items:center;font-size:.95rem}
+nav a{color:var(--muted)}nav a:hover{color:var(--text);text-decoration:none}
+button{font:inherit;cursor:pointer}
+#theme{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:.3rem .6rem}
+header.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:6rem clamp(1rem,6vw,6rem) 3rem;overflow:hidden}
+#graph{position:absolute;inset:0;width:100%;height:100%}
+.hero-inner{position:relative;max-width:760px;pointer-events:none}
+.hero-inner a,.hero-inner button{pointer-events:auto}
+.hero h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:700;letter-spacing:-.03em}
+.role{font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--accent);min-height:1.6em;margin:1rem 0}
+.role::after{content:"▍";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{color:var(--muted);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{padding:.65rem 1.1rem;border-radius:10px;border:1px solid var(--line);color:var(--text);background:var(--surface);font-weight:500}
+.btn.primary{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+section{padding:5rem clamp(1rem,6vw,6rem);max-width:1100px;margin:auto}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.6rem}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem}
+.facts{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.facts li{padding:.55rem 0 .55rem 1.1rem;color:var(--muted)}.facts b{color:var(--text);font-weight:500}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:none;color:var(--muted);border-radius:99px;padding:.3rem .9rem;font-size:.9rem}
+.chip[aria-pressed="true"]{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.proj{border-top:1px solid var(--line)}.proj:last-child{border-bottom:1px solid var(--line)}
+.proj>button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem .2rem;cursor:pointer}
+.proj>button:focus-visible{outline:2px solid var(--accent)}
+.proj h3{font-size:1.4rem}.proj .tag{color:var(--muted);font-size:.85rem}
+.proj .chev{transition:transform .25s;color:var(--accent)}
+.proj[data-open="true"] .chev{transform:rotate(90deg)}
+.proj .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.proj[data-open="true"] .body{grid-template-rows:1fr}
+.proj .body>div{overflow:hidden}
+.proj .body p{margin:0 0 .8rem;color:var(--muted);max-width:64ch}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.stack span{font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:.1rem .5rem;color:var(--text)}
+.proj .body a{display:inline-block;margin-bottom:1.2rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+.skills h3{font-size:1.05rem;margin-bottom:.7rem;color:var(--accent)}
+.skills p{margin:0;color:var(--muted);line-height:2}
+.dsa{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.card h3{font-size:1.2rem;margin-bottom:.4rem}.card p{margin:0 0 .8rem;color:var(--muted)}
+footer{padding:3rem clamp(1rem,6vw,6rem);border-top:1px solid var(--line);color:var(--muted);text-align:center}
+.contact a{margin:0 .6rem}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav .links a.hide{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <canvas id="bg"></canvas>
-  <div class="card">
+<nav>
+  <a href="#top" class="mono" style="color:var(--text)">manav.tejani</a>
+  <div class="links">
+    <a class="hide" href="#about">About</a><a href="#projects">Projects</a><a class="hide" href="#skills">Skills</a><a href="#dsa">DSA</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle light and dark theme">◐</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="graph" aria-hidden="true"></canvas>
+  <div class="hero-inner">
     <h1>Manav Tejani</h1>
-    <div class="role" id="typewriter"></div>
-    <div class="links">
-      <a href="https://github.com/Manav20032008" target="_blank" rel="noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/manav-tejani-559731373/" target="_blank" rel="noreferrer">LinkedIn</a>
+    <div class="role mono" id="role" aria-live="off"></div>
+    <p class="lede">I build machine learning systems and ship them as full-stack apps. Right now I'm teaching a compiler to find vulnerabilities in C and C++, and solving problems on LeetCode and Codeforces.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="https://github.com/Manav20032008" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/manav-tejani-559731373/" target="_blank" rel="noreferrer">LinkedIn</a>
     </div>
   </div>
-  <script>
-    const phrases = [
-      "NIT Warangal • AI/ML Freshman",
-      "Machine Learning & Data Enthusiast",
-      "Competitive Programming & Web Dev"
-    ];
-    const el = document.getElementById("typewriter");
-    let pIdx = 0, cIdx = 0, deleting = false;
-    function tickText() {
-      const current = phrases[pIdx];
-      el.textContent = current.slice(0, cIdx);
-      if (!deleting && cIdx < current.length) { cIdx++; setTimeout(tickText, 65); }
-      else if (!deleting && cIdx === current.length) { deleting = true; setTimeout(tickText, 1400); }
-      else if (deleting && cIdx > 0) { cIdx--; setTimeout(tickText, 35); }
-      else { deleting = false; pIdx = (pIdx + 1) % phrases.length; setTimeout(tickText, 300); }
-    }
-    tickText();
+</header>
 
-    const canvas = document.getElementById("bg");
-    const ctx = canvas.getContext("2d");
-    let nodes = [];
-    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-    window.addEventListener("resize", resize);
-    resize();
-    for (let i = 0; i < 45; i++) {
-      nodes.push({
-        x: Math.random() * canvas.width, y: Math.random() * canvas.height,
-        vx: (Math.random() - 0.5) * 0.8, vy: (Math.random() - 0.5) * 0.8
-      });
+<main>
+<section id="about">
+  <div>
+    <h2>About</h2>
+    <p>I'm studying Artificial Intelligence and Data Science at NIT Warangal (batch of 2029) and serve as an Executive Member of the Software Development Club.</p>
+    <p>I like projects that go all the way: a trained model, an API around it, and an interface people can actually use. Alongside that I practice data structures and algorithms every week.</p>
+  </div>
+  <ul class="facts">
+    <li><b>Studying</b><br>AI & Data Science '29, NIT Warangal</li>
+    <li><b>Club</b><br>Executive Member, Software Development Club</li>
+    <li><b>Based in</b><br>Surat, Gujarat, India</li>
+    <li><b>Practicing</b><br>LeetCode in Python, Codeforces in C++</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="chip" aria-pressed="true" data-f="all">All</button>
+    <button class="chip" aria-pressed="false" data-f="ml">Machine learning</button>
+    <button class="chip" aria-pressed="false" data-f="sec">Security</button>
+    <button class="chip" aria-pressed="false" data-f="web">Full-stack</button>
+    <button class="chip" aria-pressed="false" data-f="basics">Fundamentals</button>
+  </div>
+  <div id="list">
+    <article class="proj" data-cat="sec ml" data-open="false">
+      <button aria-expanded="false"><span><h3>VulnHGNN</h3><span class="tag mono">Secure compiler design · Python</span></span><span class="chev">▸</span></button>
+      <div class="body"><div>
+        <p>A secure compiler design project that finds vulnerabilities in C and C++ source code using AI models.</p>
+        <div class="stack mono"><span>Python</span><span>AI models</span><span>C / C++</span><span>Compiler design</span></div>
+        <a href="https://github.com/Manav20032008/VulnHGNN" target="_blank" rel="noreferrer">View on GitHub</a>
+      </div></div>
+    </article>
+    <article class="proj" data-cat="ml web" data-open="false">
+      <button aria-expanded="false"><span><h3>OncoAI</h3><span class="tag mono">Cancer cell detection · Full-stack ML</span></span><span class="chev">▸</span></button>
+      <div class="body"><div>
+        <p>Classifies 30 fine-needle-aspirate cell-nuclei features as benign or malignant. Seven candidate models are tuned with GridSearchCV and 5-fold cross-validation, and the best by F1 is saved automatically. Includes JWT auth, prediction history, CSV batch upload and an admin dashboard.</p>
+        <div class="stack mono"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>PostgreSQL</span><span>scikit-learn</span><span>XGBoost</span><span>Docker</span></div>
+        <a href="https://github.com/Manav20032008/OncoAI-cancer_cell_detection" target="_blank" rel="noreferrer">View on GitHub</a>
+      </div></div>
+    </article>
+    <article class="proj" data-cat="ml web" data-open="false">
+      <button aria-expanded="false"><span><h3>Inventory Demand Forecasting</h3><span class="tag mono">Time-series ML · Full-stack</span></span><span class="chev">▸</span></button>
+      <div class="body"><div>
+        <p>Predicts future product demand from sales history using lag, rolling and date features, so stores can avoid stockouts and overstock. Served by a FastAPI backend with prediction history and analytics, and a React dashboard.</p>
+        <div class="stack mono"><span>XGBoost</span><span>LightGBM</span><span>Pandas</span><span>FastAPI</span><span>SQLAlchemy</span><span>React + Vite</span><span>Recharts</span><span>Docker</span></div>
+        <a href="https://github.com/Manav20032008/INVENTORY-DEMAND-FORECASTING" target="_blank" rel="noreferrer">View on GitHub</a>
+      </div></div>
+    </article>
+    <article class="proj" data-cat="basics" data-open="false">
+      <button aria-expanded="false"><span><h3>Chess</h3><span class="tag mono">Two-player game · pygame</span></span><span class="chev">▸</span></button>
+      <div class="body"><div>
+        <p>A two-player chess game written in Python with pygame.</p>
+        <div class="stack mono"><span>Python</span><span>pygame</span></div>
+        <a href="https://github.com/Manav20032008/Chess" target="_blank" rel="noreferrer">View on GitHub</a>
+      </div></div>
+    </article>
+    <article class="proj" data-cat="basics" data-open="false">
+      <button aria-expanded="false"><span><h3>CPP</h3><span class="tag mono">C++ basics</span></span><span class="chev">▸</span></button>
+      <div class="body"><div>
+        <p>The file I wrote while learning C++ basic syntax. It's where the C++ side of my competitive programming started.</p>
+        <div class="stack mono"><span>C++</span></div>
+        <a href="https://github.com/Manav20032008/CPP" target="_blank" rel="noreferrer">View on GitHub</a>
+      </div></div>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3 class="mono">Languages</h3><p>C · C++ · Python · JavaScript · HTML · CSS</p></div>
+    <div><h3 class="mono">Web and backend</h3><p>React · Tailwind · FastAPI · PostgreSQL</p></div>
+    <div><h3 class="mono">Machine learning</h3><p>PyTorch · scikit-learn · Transformers · NLTK</p></div>
+    <div><h3 class="mono">Data and math</h3><p>NumPy · Pandas · SciPy · SymPy · Matplotlib · Seaborn</p></div>
+  </div>
+</section>
+
+<section id="dsa">
+  <h2>Problem solving</h2>
+  <div class="dsa">
+    <div class="card"><h3>LeetCode</h3><p>Solutions in Python, sorted by topic.</p><a href="https://leetcode.com/u/Manav20032008/" target="_blank" rel="noreferrer">Manav20032008</a></div>
+    <div class="card"><h3>Codeforces</h3><p>Contest solutions in C++.</p><a href="https://codeforces.com/profile/manavc2006" target="_blank" rel="noreferrer">manavc2006</a></div>
+    <div class="card"><h3>C-DSA tracker</h3><p>My question sheet by topic, with every solution.</p><a href="https://github.com/Manav20032008/C-DSA" target="_blank" rel="noreferrer">Open the repo</a></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p>Open to collaborating on ML, security tooling and web projects. The quickest way to reach me is LinkedIn.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://www.linkedin.com/in/manav-tejani-559731373/" target="_blank" rel="noreferrer">Message me on LinkedIn</a>
+    <a class="btn" href="https://github.com/Manav20032008" target="_blank" rel="noreferrer">Follow on GitHub</a>
+  </div>
+</section>
+</main>
+<footer>Designed and built by Manav Tejani</footer>
+
+<script>
+// theme
+const root=document.documentElement;
+document.getElementById("theme").onclick=()=>{
+  const light=getComputedStyle(root).getPropertyValue("--bg").trim()==="#f5f8fc";
+  root.dataset.theme=light?"dark":"light";
+};
+// typewriter
+const phrases=["AI & Data Science at NIT Warangal","Machine learning to full-stack apps","Secure compilers and vulnerability detection","LeetCode · Codeforces · DSA"];
+const el=document.getElementById("role");let p=0,c=0,del=false;
+(function tick(){const s=phrases[p];el.textContent=s.slice(0,c);
+ if(!del&&c<s.length){c++;setTimeout(tick,60)}
+ else if(!del){del=true;setTimeout(tick,1400)}
+ else if(c>0){c--;setTimeout(tick,30)}
+ else{del=false;p=(p+1)%phrases.length;setTimeout(tick,300)}})();
+// project accordion + filter
+const items=[...document.querySelectorAll(".proj")];
+items.forEach(a=>a.querySelector("button").onclick=e=>{
+  const open=a.dataset.open!=="true";a.dataset.open=open;e.currentTarget.setAttribute("aria-expanded",open)});
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  items.forEach(a=>a.hidden=!(b.dataset.f==="all"||a.dataset.cat.split(" ").includes(b.dataset.f)))});
+// hero graph: nodes are the tech stack, the cursor pulls them together
+const cv=document.getElementById("graph"),ctx=cv.getContext("2d");
+const names=["C","C++","Python","React","Tailwind","FastAPI","Postgres","PyTorch","NumPy","Pandas","scikit-learn","SciPy","SymPy","NLTK","Transformers","JS","HTML","CSS"];
+let W,H,nodes=[],mouse={x:-999,y:-999};
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function size(){const r=cv.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height}
+addEventListener("resize",size);size();
+nodes=names.map(n=>({n,x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5}));
+cv.parentElement.addEventListener("pointermove",e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
+cv.parentElement.addEventListener("pointerleave",()=>{mouse.x=mouse.y=-999});
+function frame(){
+  const cs=getComputedStyle(root),ac=cs.getPropertyValue("--accent").trim(),mu=cs.getPropertyValue("--muted").trim();
+  ctx.clearRect(0,0,W,H);ctx.font="12px JetBrains Mono, monospace";
+  for(const a of nodes){
+    if(!reduce){
+      const dx=mouse.x-a.x,dy=mouse.y-a.y,d=Math.hypot(dx,dy);
+      if(d<220){a.vx+=dx/d*.02;a.vy+=dy/d*.02}
+      a.vx*=.99;a.vy*=.99;a.x+=a.vx;a.y+=a.vy;
+      if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
     }
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i];
-        a.x += a.vx; a.y += a.vy;
-        if (a.x < 0 || a.x > canvas.width) a.vx *= -1;
-        if (a.y < 0 || a.y > canvas.height) a.vy *= -1;
-        ctx.fillStyle = "rgba(56, 189, 248, 0.7)";
-        ctx.beginPath(); ctx.arc(a.x, a.y, 2, 0, Math.PI * 2); ctx.fill();
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j];
-          const dist = Math.hypot(a.x - b.x, a.y - b.y);
-          if (dist < 130) {
-            ctx.strokeStyle = `rgba(56, 189, 248, ${0.18 * (1 - dist / 130)})`;
-            ctx.lineWidth = 1;
-            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-          }
-        }
-      }
-      requestAnimationFrame(animate);
-    }
-    animate();
-  </script>
+  }
+  for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+    const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+    if(d<170){ctx.globalAlpha=.35*(1-d/170);ctx.strokeStyle=ac;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
+  }
+  for(const a of nodes){
+    const near=Math.hypot(mouse.x-a.x,mouse.y-a.y)<120;
+    ctx.globalAlpha=near?1:.55;ctx.fillStyle=near?ac:mu;
+    ctx.beginPath();ctx.arc(a.x,a.y,near?4:2.5,0,7);ctx.fill();
+    ctx.fillText(a.n,a.x+8,a.y+4);
+  }
+  ctx.globalAlpha=1;if(!reduce)requestAnimationFrame(frame)
+}
+frame();
+</script>
 </body>
 </html>
