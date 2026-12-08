@@ -112,10 +112,21 @@ Where I started with C++: basic syntax practice files.<br>
 
 ---
 
+
 ## Problem solving
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/Manav20032008?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" />
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/manavc2006">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=manavc2006" alt="Codeforces stats" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://codeforces-readme-stats.vercel.app/api/badge?username=manavc2006" alt="Codeforces rating badge" />
 </p>
 
 ---
