@@ -25,28 +25,29 @@
 
 ## Tech stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css" />
+### Languages
 
-**Web & backend**<br>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,fastapi,postgres,docker" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css" height="48" alt="Languages" />
 
-**ML & data**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas" />
-<img style="height:82px" src="https://imgs.search.brave.com/45FK938Tilv0m20ig8ngN6ViCAM9fTimM6vHdbOiMNk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy8z/LzMxL051bVB5X2xv/Z29fMjAyMC5zdmc" />
-<img style="height:82px" src="https://imgs.search.brave.com/iBTUL2bYENOyIEpJqFOpMaXv3Xxjb6Mg0ualHXi2EK0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wYW5k/YXMucHlkYXRhLm9y/Zy9zdGF0aWMvaW1n/L3BhbmRhc193aGl0/ZS5zdmc" />
-<!-- <img class="images" src="https://imgs.search.brave.com/pifZsluYu3onuMH9BccAPGQj-2UViesjuEgiDNStCNU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9wbmds/b2dvLnNncDEuZGln/aXRhbG9jZWFuc3Bh/Y2VzLmNvbS9kZXZp/Y29uL21hdHBsb3Rs/aWItb3JpZ2luYWwt/d29yZG1hcmsuc3Zn" /> -->
-<img style="height:132px" src="https://imgs.search.brave.com/pifZsluYu3onuMH9BccAPGQj-2UViesjuEgiDNStCNU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9wbmds/b2dvLnNncDEuZGln/aXRhbG9jZWFuc3Bh/Y2VzLmNvbS9kZXZp/Y29uL21hdHBsb3Rs/aWItb3JpZ2luYWwt/d29yZG1hcmsuc3Zn" /><br>
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
-![NLTK](https://img.shields.io/badge/NLTK-154f5b?style=flat-square)
-![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=flat-square&logoColor=black)
-![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
+### Web & backend
 
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,fastapi,postgres,docker" height="48" alt="Web & backend" />
 
+### ML & data
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn" height="48" alt="PyTorch & Scikit-Learn" /><br>
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=E70488)
+![SciPy](https://img.shields.io/badge/-SciPy-242938?style=flat-square&logo=scipy&logoColor=8CAAE6)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-242938?style=flat-square&logoColor=white)
+![Seaborn](https://img.shields.io/badge/-Seaborn-242938?style=flat-square&logoColor=white)
+![NLTK](https://img.shields.io/badge/-NLTK-242938?style=flat-square&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/-HF-242938?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![SymPy](https://img.shields.io/badge/-SymPy-242938?style=flat-square&logo=sympy&logoColor=3B5526)
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" height="48" alt="Tools" />
 ---
 
 ## Featured projects
