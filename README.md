@@ -48,6 +48,7 @@
 ### Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" height="48" alt="Tools" />
+
 ---
 
 ## Featured projects
