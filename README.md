@@ -32,7 +32,11 @@
 <img src="https://skillicons.dev/icons?i=react,tailwind,vite,fastapi,postgres,docker" />
 
 **ML & data**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas" /><br>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy,pandas" />
+<img style="height:82px" src="https://imgs.search.brave.com/45FK938Tilv0m20ig8ngN6ViCAM9fTimM6vHdbOiMNk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy8z/LzMxL051bVB5X2xv/Z29fMjAyMC5zdmc" />
+<img style="height:82px" src="https://imgs.search.brave.com/iBTUL2bYENOyIEpJqFOpMaXv3Xxjb6Mg0ualHXi2EK0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wYW5k/YXMucHlkYXRhLm9y/Zy9zdGF0aWMvaW1n/L3BhbmRhc193aGl0/ZS5zdmc" />
+<!-- <img class="images" src="https://imgs.search.brave.com/pifZsluYu3onuMH9BccAPGQj-2UViesjuEgiDNStCNU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9wbmds/b2dvLnNncDEuZGln/aXRhbG9jZWFuc3Bh/Y2VzLmNvbS9kZXZp/Y29uL21hdHBsb3Rs/aWItb3JpZ2luYWwt/d29yZG1hcmsuc3Zn" /> -->
+<img style="height:132px" src="https://imgs.search.brave.com/pifZsluYu3onuMH9BccAPGQj-2UViesjuEgiDNStCNU/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9wbmds/b2dvLnNncDEuZGln/aXRhbG9jZWFuc3Bh/Y2VzLmNvbS9kZXZp/Y29uL21hdHBsb3Rs/aWItb3JpZ2luYWwt/d29yZG1hcmsuc3Zn" /><br>
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
