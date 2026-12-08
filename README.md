@@ -123,16 +123,7 @@ Where I started with C++: basic syntax practice files.<br>
 ## GitHub analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manav20032008&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manav20032008&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manav20032008&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manav20032008&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 <p align="center">
